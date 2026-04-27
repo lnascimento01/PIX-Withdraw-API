@@ -1,0 +1,7 @@
+/vendor/
+/runtime/
+/.phpunit.result.cache
+.env
+/.idea/
+/.vscode/
+/composer.phar

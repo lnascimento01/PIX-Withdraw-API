@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit
+    bootstrap="tests/bootstrap.php"
+    colors="true"
+    executionOrder="depends,defects"
+    cacheDirectory=".phpunit.cache"
+>
+    <testsuites>
+        <testsuite name="Application Test Suite">
+            <directory>tests/Feature</directory>
+            <directory>tests/Integration</directory>
+        </testsuite>
+    </testsuites>
+    <php>
+        <env name="APP_ENV" value="test"/>
+        <env name="SCAN_CACHEABLE" value="false"/>
+    </php>
+</phpunit>

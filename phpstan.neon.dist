@@ -1,0 +1,13 @@
+parameters:
+    level: 5
+    paths:
+        - app
+        - tests
+        - seeders
+    bootstrapFiles:
+        - phpstan-bootstrap.php
+    stubFiles:
+        - phpstan-stubs/swoole.php
+    excludePaths:
+        analyse:
+            - tests/Integration/WithdrawConcurrencyTest.php
